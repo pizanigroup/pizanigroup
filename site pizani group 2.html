@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pizani Group</title>
+<style>
+  body {margin:0;font-family:Arial,sans-serif;line-height:1.6;color:#333;}
+  header {background:#0d6efd;color:#fff;padding:60px 20px;text-align:center;}
+  header h1 {margin:0;font-size:2.5em;}
+  header p {margin:10px 0;font-size:1.2em;}
+  .btn {display:inline-block;background:#ffc107;color:#000;padding:10px 20px;margin:10px 0;text-decoration:none;font-weight:bold;border-radius:5px;}
+  section {padding:60px 20px;}
+  h2 {text-align:center;margin-bottom:40px;}
+  .grid {display:flex;flex-wrap:wrap;gap:20px;justify-content:center;}
+  .card {background:#f8f9fa;padding:20px;border-radius:10px;flex:1 1 250px;max-width:300px;text-align:center;}
+  footer {background:#333;color:#fff;text-align:center;padding:20px;}
+  a {color:inherit;text-decoration:none;}
+  form {max-width:400px;margin:0 auto;display:flex;flex-direction:column;gap:10px;}
+  input, textarea {padding:10px;border-radius:5px;border:1px solid #ccc;width:100%;}
+  button {padding:10px;background:#0d6efd;color:#fff;border:none;border-radius:5px;font-weight:bold;cursor:pointer;}
+  @media(max-width:768px){.grid{flex-direction:column;align-items:center;}}
+</style>
+</head>
+<body>
+
+<!-- Header / Home -->
+<header>
+  <h1>Pizani Group</h1>
+  <p>Transformamos suas ideias em design que vende</p>
+  <a href="#contato" class="btn">Solicite seu orçamento</a>
+</header>
+
+<!-- Serviços -->
+<section id="servicos">
+  <h2>Serviços</h2>
+  <div class="grid">
+    <div class="card"><h3>Logotipos & Identidade Visual</h3></div>
+    <div class="card"><h3>Artes para Redes Sociais</h3></div>
+    <div class="card"><h3>Flyers & Banners</h3></div>
+    <div class="card"><h3>E-books & Apresentações</h3></div>
+    <div class="card"><h3>Edição de Fotos & Posts</h3></div>
+    <div class="card"><h3>Motion Design (opcional)</h3></div>
+  </div>
+</section>
+
+<!-- Portfólio -->
+<section id="portfolio">
+  <h2>Portfólio</h2>
+  <div class="grid">
+    <div class="card">Projeto 1</div>
+    <div class="card">Projeto 2</div>
+    <div class="card">Projeto 3</div>
+    <div class="card">Projeto 4</div>
+  </div>
+</section>
+
+<!-- Sobre / Equipe -->
+<section id="sobre">
+  <h2>Sobre o Pizani Group</h2>
+  <p>Especialistas em design digital, branding e marketing visual. Transformamos ideias em artes que vendem, com rapidez e criatividade.</p>
+</section>
+
+<!-- Contato -->
+<section id="contato">
+  <h2>Contato</h2>
+  <form action="https://wa.me/5516991928736" method="get" target="_blank">
+    <input type="text" name="nome" placeholder="Seu nome" required>
+    <input type="email" name="email" placeholder="Seu e-mail" required>
+    <textarea name="mensagem" rows="4" placeholder="Mensagem" required></textarea>
+    <button type="submit">Enviar pelo WhatsApp</button>
+  </form>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>Contato: <a href="https://wa.me/5516991928736" target="_blank">16 99192-8736 (WhatsApp)</a></p>
+  <p>&copy; 2025 Pizani Group</p>
+</footer>
+
+</body>
+</html>
